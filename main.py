@@ -8,6 +8,16 @@
 import os
 import shutil
 
+# Why this frame wins the first glance:
+# - the loaf is larger than the robot, so scale is the joke;
+# - its bubble bulge makes the lopsided shape unmistakable;
+# - the tiptoe pose and lifted foot show proud effort;
+# - the slipping chef hat adds a second, smaller gag;
+# - the flour handprint proves this robot really baked it;
+# - warm window light keeps the scene friendly, not messy;
+# - the blurred kitchen leaves robot and loaf as one silhouette;
+# - there is deliberately no text, sign, label or caption.
+
 
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
