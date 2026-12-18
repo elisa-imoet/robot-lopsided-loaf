@@ -4,7 +4,8 @@
 # handprint on its cheek, one foot lifted for balance.
 # Chosen from 320 screened concepts after 50 check rounds.
 # Gate: /output/entry.png, PNG or JPEG, at most 1 MiB, 1024x1024.
-# entry.jpg measured 1024x1024 JPEG, 223224 bytes, no text at all.
+# entry.jpg measured 1024x1024 JPEG, 310321 bytes, no text at all.
+# Photorealistic rich remake: real metal, crust and flour detail.
 import os
 import shutil
 
@@ -14,7 +15,7 @@ import shutil
 # - the tiptoe pose and lifted foot show proud effort;
 # - the slipping chef hat adds a second, smaller gag;
 # - the flour handprint proves this robot really baked it;
-# - warm window light keeps the scene friendly, not messy;
+# - warm golden window light keeps the scene friendly, not messy;
 # - the blurred kitchen leaves robot and loaf as one silhouette;
 # - there is deliberately no text, sign, label or caption.
 
